@@ -1,6 +1,13 @@
 h1{
   border-color: #d3e644;
+  color:  #d3e644;
   border-style: dashed;
+  font-family: 'Courier New', Courier, monospace;
+  background-color: darkolivegreen;
+}
+
+body{
+  background-color: dimgray;
 }
 
 table {
